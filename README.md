@@ -5,7 +5,7 @@
 ![Statsmodels](https://img.shields.io/badge/statsmodels-0.14+-critical.svg)
 ![yfinance](https://img.shields.io/badge/yfinance-0.2+-darkgreen.svg)
 
-## 📚 Project Overview
+##  Project Overview
 
 This project demonstrates two fundamental challenges in financial econometrics:
 
@@ -34,7 +34,7 @@ The project is structured around two independent but complementary case studies.
 
 ---
 
-# 🎯 Key Financial Econometrics Concepts Demonstrated
+#  Key Financial Econometrics Concepts Demonstrated
 
 ## 1. Non-Stationarity & Unit Root Testing
 
@@ -106,7 +106,7 @@ CPI = 1.0 + 9.7363 × (Interest Rate)
 
 ---
 
-# 📊 Key Results & Findings
+#  Key Results & Findings
 
 ## Challenge 1: Inflation-Interest Rate Cointegration
 
@@ -145,7 +145,7 @@ CPI = 1.0 + 9.7363 × (Interest Rate)
 
 ---
 
-# 🚀 How to Run the Project
+#  How to Run the Project
 
 ## Prerequisites
 
@@ -192,7 +192,7 @@ pip install pandas numpy statsmodels pandas-datareader yfinance matplotlib seabo
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 ```text
 Financial_Econometrics_GWP/
@@ -204,7 +204,7 @@ Financial_Econometrics_GWP/
 
 ---
 
-# 🔮 Key Takeaways for Quantitative Research
+#  Key Takeaways for Quantitative Research
 
 ## Stationarity is Critical
 
