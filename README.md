@@ -93,7 +93,7 @@ CPI = 1.0 + 9.7363 × (Interest Rate)
 
 ---
 
-# 🛠️ Technologies & Libraries
+#  Technologies & Libraries
 
 | Category             | Libraries                                                 |
 | -------------------- | --------------------------------------------------------- |
